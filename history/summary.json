@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/2witter.com.ico",
     "slug": "2witter",
     "status": "up",
-    "uptime": "98.22%",
+    "uptime": "98.23%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 805,
-    "timeDay": 759,
-    "timeWeek": 699,
-    "timeMonth": 616,
-    "timeYear": 692,
+    "time": 804,
+    "timeDay": 628,
+    "timeWeek": 703,
+    "timeMonth": 621,
+    "timeYear": 691,
     "dailyMinutesDown": {
       "2026-01-10": 18
     }
